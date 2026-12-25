@@ -10,3 +10,8 @@ add_executable(kv_cache_test engine/tests/kv_cache_test.cpp)
 target_include_directories(kv_cache_test PRIVATE engine/include)
 target_compile_options(kv_cache_test PRIVATE -Wall -Wextra -Werror)
 add_test(NAME kv_cache_test COMMAND kv_cache_test)
+
+add_executable(engine_contract_test engine/tests/engine_contract_test.cpp)
+target_include_directories(engine_contract_test PRIVATE engine/include)
+target_compile_options(engine_contract_test PRIVATE -Wall -Wextra -Werror)
+add_test(NAME engine_contract_test COMMAND engine_contract_test)
