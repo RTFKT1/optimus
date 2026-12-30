@@ -13,3 +13,13 @@ jobs:
       - uses: actions/checkout@v6
       - run: docker build -t optimus:ci .
       - run: docker run --rm optimus:ci
+
+  python-tests:
+    runs-on: ubuntu-24.04-arm
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -e '.[test]'
+      - run: pytest -q
