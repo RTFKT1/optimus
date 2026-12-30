@@ -15,3 +15,8 @@ add_executable(engine_contract_test engine/tests/engine_contract_test.cpp)
 target_include_directories(engine_contract_test PRIVATE engine/include)
 target_compile_options(engine_contract_test PRIVATE -Wall -Wextra -Werror)
 add_test(NAME engine_contract_test COMMAND engine_contract_test)
+
+add_executable(tensor_test engine/tests/tensor_test.cpp)
+target_include_directories(tensor_test PRIVATE engine/include)
+target_compile_options(tensor_test PRIVATE -Wall -Wextra -Werror)
+add_test(NAME tensor_test COMMAND tensor_test)
