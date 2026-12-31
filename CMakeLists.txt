@@ -20,3 +20,8 @@ add_executable(tensor_test engine/tests/tensor_test.cpp)
 target_include_directories(tensor_test PRIVATE engine/include)
 target_compile_options(tensor_test PRIVATE -Wall -Wextra -Werror)
 add_test(NAME tensor_test COMMAND tensor_test)
+
+add_executable(matmul_test engine/tests/matmul_test.cpp)
+target_include_directories(matmul_test PRIVATE engine/include)
+target_compile_options(matmul_test PRIVATE -Wall -Wextra -Werror)
+add_test(NAME matmul_test COMMAND matmul_test)

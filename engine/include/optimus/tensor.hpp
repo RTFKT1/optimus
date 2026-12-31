@@ -30,6 +30,9 @@ namespace optimus{
         std::span<const std::size_t> strides() const {return strides_;}
         std::size_t size() const {return data_.size();} 
 
+        std::span<float> data() { return data_; }
+        std::span<const float> data() const { return data_; }   
+
         private:
         std::size_t offset(std::span<const std::size_t> index) const{
             if(index.size() != shape_.size()) throw std::invalid_argument("wrong rank");
